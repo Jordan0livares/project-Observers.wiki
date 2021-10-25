@@ -1,3 +1,6 @@
-Welcome to the project-Observers wiki!
+## Welcome to the project-Observers wiki!
+This project is based off of [Medium](https://medium.com/)
+
+Observers, a [Medium](https://medium.com/) clone, is a open platform where readers find unexplained phenomenon's of the world, and where Observers tell there stories. 
 
 ## [Feature List](./feature-list)
