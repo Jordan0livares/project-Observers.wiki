@@ -1,4 +1,3 @@
-# Feature List
 Observers, a [Medium](https://medium.com/) clone, is a website for users to share unexplained phenomenon stories, read other observers stories, and engage in light conversations.
    
 ## 1. New account creation, log in, log out, and guest/demo login
