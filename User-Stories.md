@@ -92,3 +92,9 @@
   * When I'm on `/stories/:id` page:
     * Near the beginning of the story and at the end, there'll be a **Follow** button I can click. 
       * So that I can stay updated with the Observers most recent publish stories on feed. 
+
+# Likes 
+* As a logged in user, I want to be able to Like a story that I have read to show my support. 
+  * When I'm on `/stories/:id` page: 
+    * Near the beginning or at the end of the story, close to the Follow button a **Thumb-Up** button will be available to click on. 
+      * So that I can show my support that I have liked the Observer story. 
