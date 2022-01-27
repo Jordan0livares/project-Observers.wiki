@@ -89,6 +89,6 @@
 
 # Following and Feed
 * As a logged in user, I want to be able to follow an Observer to receive their stories on my feed. 
-  * When I am `/stories/:id` page:
+  * When I'm on `/stories/:id` page:
     * Near the beginning of the story and at the end, there'll be a **Follow** button I can click. 
       * So that I can stay updated with the Observers most recent publish stories on feed. 
